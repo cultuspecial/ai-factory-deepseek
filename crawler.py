@@ -1,6 +1,5 @@
-import json
 import argparse
-import sys
+import json
 
 def crawl_rss_or_api(topic):
     # 模拟真实稳定的数据源接口
